@@ -1,1 +1,1 @@
-This is a documentation about Fundamentals of Testing for Android Studio : https://developer.android.com/training/testing/fundamentals
+Documentation about Fundamentals of Testing for Android Studio : https://developer.android.com/training/testing/fundamentals
